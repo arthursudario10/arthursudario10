@@ -72,8 +72,8 @@ Gosto de aprender na prática, conhecer novos lugares e sempre me manter atualiz
 
 ## 🎮 Interesses
 🏃‍♂️ Esportes  
-🏋️ Educação física  
-🎬 Filmes  
+🏋️ Design 
+🎬 Marketing
 🌍 Geopolítica  
 💻 Desenvolvimento de Sistemas  
 
