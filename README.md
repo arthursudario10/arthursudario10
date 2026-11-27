@@ -70,12 +70,13 @@ Gosto de aprender na prática, conhecer novos lugares e sempre me manter atualiz
 
 ---
 
-## 🎮 Interesses
-🏃‍♂️ Esportes  
-🏋️ Design 
-🎬 Marketing
-🌍 Geopolítica  
-💻 Desenvolvimento de Sistemas  
+### 🎮 Interesses
+
+- ⚽ Esportes
+- 🎨 Design
+- 📈 Marketing
+- 🌍 Geopolítica
+- 💻 Desenvolvimento de Sistemas  
 
 ---
 
